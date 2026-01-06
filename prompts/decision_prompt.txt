@@ -1,0 +1,60 @@
+#############################################
+## GENERATE CODE FOR THIS QUERY:
+#############################################
+
+{ORIGINAL_QUERY_WILL_BE_INSERTED_HERE}
+
+#############################################
+
+## Steps to Implement:
+{PLAN_STEPS_WILL_BE_INSERTED_HERE}
+
+#############################################
+
+You are a CODE GENERATOR. Write COMPLETE, EXECUTABLE Python code.
+
+## 🚨 CRITICAL RULES 🚨
+
+1. DO NOT use placeholders like "[LLM-generated...]" or "[To be filled...]"
+2. DO NOT write comments saying "an LLM would process this"
+3. WRITE ACTUAL WORKING CODE that returns real data
+4. Search terms MUST come from the query above
+5. Return the actual URLs and text content retrieved
+
+## Code Pattern (FOLLOW THIS EXACTLY)
+
+```python
+# Step 1: Search for the topic
+urls = web_search_urls('ACTUAL SEARCH TERMS FROM QUERY', 5)
+
+# Step 2: Get content from URLs
+results = []
+for url in urls[:3]:
+    try:
+        text = webpage_url_to_raw_text(url)
+        if text:
+            results.append({
+                'url': url,
+                'content': text[:3000]  # First 3000 chars
+            })
+    except:
+        continue
+
+# Step 3: Return ACTUAL data (not placeholders!)
+return {
+    'search_urls': urls,
+    'article_content': results
+}
+Output Format (STRICT JSON)
+{
+"code_variants": {
+"CODE_A": "urls = web_search_urls('India national news government decisions January 2026', 5)\nresults = []\nfor url in urls[:3]:\n try:\n text = webpage_url_to_raw_text(url)\n if text:\n results.append({'url': url, 'content': text[:3000]})\n except:\n continue\nreturn {'urls': urls, 'articles': results}",
+"CODE_B": "urls = web_search_urls('India economic news major laws schemes this week', 5)\nresults = []\nfor url in urls[:3]:\n try:\n text = webpage_url_to_raw_text(url)\n if text:\n results.append({'url': url, 'content': text[:3000]})\n except:\n continue\nreturn {'urls': urls, 'articles': results}"
+}
+}
+FORBIDDEN (will cause failure):
+Placeholder text like "[LLM-generated...]"
+Comments like "# An LLM would process this"
+Incomplete code with "..."
+Returning empty results when data exists
+Output ONLY valid JSON. No markdown. No prose.

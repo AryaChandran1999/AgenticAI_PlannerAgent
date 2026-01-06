@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Session logs (optional - remove this line if you want to include them)
+memory/session_logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# UV/pip
+.uv/
+*.egg-info/

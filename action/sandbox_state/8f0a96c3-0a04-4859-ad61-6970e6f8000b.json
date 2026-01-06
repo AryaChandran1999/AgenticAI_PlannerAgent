@@ -1,0 +1,15 @@
+{
+  "search_results_0A": [
+    "https://www.bing.com/ck/a?!&&p=9f06398c737f46ad7eb5a51a43ed57680534e4d50505b85f94ef2c5ac21bdb4aJmltdHM9MTc2NjQ0ODAwMA&ptn=3&ver=2&hsh=4&fclid=273b1384-4194-6822-0922-0548409569a6&u=a1aHR0cHM6Ly93d3cuYmJjLmNvbS9uZXdzL3dvcmxkLWFzaWEtaW5kaWEtNjg5MTgzMzA&ntb=1",
+    "https://www.bing.com/ck/a?!&&p=46cd8db800863431dd61b7fa2eab2158f703721a1f332db3a0047f8c1e2be42eJmltdHM9MTc2NjQ0ODAwMA&ptn=3&ver=2&hsh=4&fclid=273b1384-4194-6822-0922-0548409569a6&u=a1aHR0cHM6Ly9yZXV0ZXJzaW5zdGl0dXRlLnBvbGl0aWNzLm94LmFjLnVrL25ld3MvYWktZGVlcGZha2VzLWJhZC1sYXdzLWFuZC1iaWctZmF0LWluZGlhbi1lbGVjdGlvbg&ntb=1",
+    "https://www.bing.com/ck/a?!&&p=b7ee853ef179ae2c61c43337bd4845fe0ec6bc9f5ef1de9145e6d8a719c14ce6JmltdHM9MTc2NjQ0ODAwMA&ptn=3&ver=2&hsh=4&fclid=273b1384-4194-6822-0922-0548409569a6&u=a1aHR0cHM6Ly9nbmV0LXJlc2VhcmNoLm9yZy8yMDI0LzA5LzExL2RlZXAtZmFrZXMtZGVlcGVyLWltcGFjdHMtYWlzLXJvbGUtaW4tdGhlLTIwMjQtaW5kaWFuLWdlbmVyYWwtZWxlY3Rpb24tYW5kLWJleW9uZC8&ntb=1"
+  ],
+  "ai_article_summary_1A": [
+    {
+      "type": "text",
+      "text": "During India's elections, AI-generated content, including deepfakes, is increasingly prevalent, raising concerns about misinformation. Fact-checkers discovered an AI-generated video of a deceased Tamil Tiger leader's daughter giving a speech, highlighting the technology's potential for political manipulation. The use of AI ranges from campaign videos and personalized messages to manipulated videos of celebrities endorsing political candidates. While some use AI for harmless content, experts worry about its impact on spreading fake news, potentially inciting unrest. The technology's ability to create convincing fake content makes it difficult to distinguish between reality and fiction. Former election commissioners warn that AI-fueled misinformation can spread rapidly and have dangerous consequences. There is a risk that emotionally charged issues can easily be used to manipulate voters using AI, threatening the integrity of the electoral process.",
+      "annotations": null,
+      "_meta": null
+    }
+  ]
+}

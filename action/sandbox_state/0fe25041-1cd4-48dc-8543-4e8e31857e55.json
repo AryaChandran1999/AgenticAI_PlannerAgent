@@ -1,0 +1,66 @@
+{
+  "news_urls_0A": [
+    "https://m.economictimes.com/news/economy",
+    "https://www.moneycontrol.com/news/business/economy/",
+    "https://www.thehindu.com/topic/Policy_Watch/",
+    "https://www.india.gov.in/news_lists?a490387563",
+    "https://economictimes.indiatimes.com/headlines.cms"
+  ],
+  "news_summaries_1A": [
+    {
+      "url": "https://m.economictimes.com/news/economy",
+      "summary": [
+        {
+          "type": "text",
+          "text": "In late December 2025, the Indian government's economic focus is on fiscal consolidation and boosting economic growth through targeted policies. Key points include:\n\n*   **Government Fiscal Policy:** The government aims to reduce the fiscal deficit to below 4.5% of GDP and lower debt levels, as part of its \"Viksit Bharat\" agenda.\n*   **Union Budget 2026:** Priorities include expanding the direct tax base, encouraging private investment, and fostering manufacturing and R&D through incentives. Reforms are suggested to extend GST principles to direct taxes, focusing on policy certainty and compliance.\n*   **Economic Growth:** Goldman Sachs predicts India will beat consensus growth estimates, projecting 6.7% growth in 2026 and 6.8% in 2027.\n*   **Trade:** India has signed several trade accords, the effectiveness of which is being analyzed.\n*   **Sector-Specific Issues:** The jute and tea sectors in West Bengal are experiencing strain. There is a push for a customs duty waiver for SEZ-made drugs sold locally. Mortgage companies are requesting a tax holiday for affordable housing projects.\n*   **Call for Increased Investment:** India Inc. is encouraged to increase capital expenditure (capex).",
+          "annotations": null,
+          "_meta": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.moneycontrol.com/news/business/economy/",
+      "summary": [
+        {
+          "type": "text",
+          "text": "This article from Moneycontrol focuses on the Indian economy and its interactions with the global landscape. Here's a summary:\n\n**Government Decisions & Schemes:**\n\n*   **15th Finance Commission Claims:** The central government set a March 31st deadline for states to claim ₹1.6 lakh crore in pending funds from the 15th Finance Commission. Unclaimed funds will revert to the government.\n*   **AY26 Nudge Campaign:** The Central Board of Direct Taxes (CBDT) launched a data-driven campaign advising taxpayers to revise income tax returns (ITRs) by December 31, 2025, particularly flagging potentially bogus political donations.\n*   **Aviation Sector Incentives:** The upcoming Budget 2026 is likely to include incentives for small aircraft manufacturers, which has received preliminary approval from the finance ministry.\n\n**Major Laws & Policies (International):**\n\n*   **US H-1B Visa Changes:** The US is considering a wage-weighted H-1B lottery, which could impact Indian tech workers who have historically relied on this visa.\n*   **Trump Tariffs:** Trump-era tariffs on China, India, and Cambodia continue to affect US Christmas merchandise costs.\n*   **Export Curbs:** The article emphasizes the futility of export curbs, citing the examples of the U.S. and China weaponizing export curbs and countries seeking alternatives.\n*   **India-New Zealand FTA:** The India-New Zealand Free Trade Agreement (FTA) is highlighted as important.\n\n**Economic Events & Trends:**\n\n*   **RBI Forex Operations:** The Reserve Bank of India's (RBI) foreign exchange operations in 2025 are expected to influence its actions in 2026, as the RBI's forward book lightens providing elbow room to intervene.\n*   **US GDP Growth:** The US GDP grew 4.3% in the third quarter, driven by consumer spending.\n*   **Semiconductor Supply Chains:** The article emphasizes the need for India to leverage geopolitics and partnerships to secure its position in resilient semiconductor supply chains.\n*   **Hospital Chains:** A Moneycontrol Pro Panorama discusses the development of pan-India hospital chains.\n*   **Export Diversification:** New Zealand can absorb $3.3 billion of US tariff-hit exports from India.\n*   **China's Export Pivot:** China's export pivot creates new risks.",
+          "annotations": null,
+          "_meta": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.thehindu.com/topic/Policy_Watch/",
+      "summary": [
+        {
+          "type": "text",
+          "text": "Based on the provided text snippets from \"The Hindu\" on December 24, 2025, here's a summary focusing on government decisions, major laws/schemes, and significant economic/social events in India:\n\n*   **Government Decisions/Schemes:**\n    *   The Telangana government is set to launch a new MSME (Micro, Small & Medium Enterprises) policy.\n    *   The Cabinet has approved the \"Vigyan Dhara\" scheme (details not provided in the context).\n    *   The Telangana government is forming a joint consultative committee on industries with the Confederation of Indian Industry (CII).\n    *   Protests are occurring in West Bengal related to the exclusion of names from the \"Banglar Awas Yojana\" (housing scheme).\n\n*   **Social Events/Concerns:**\n    *   Congress party criticizes BJP with regards to the safety of women, raising questions about the effectiveness of \"Beti Bachao\" campaign (\"Save the Daughters\").\n    *   A public hearing was held by the Telangana Education Commission in Nalgonda.",
+          "annotations": null,
+          "_meta": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.india.gov.in/news_lists?a490387563",
+      "summary": [
+        {
+          "type": "text",
+          "text": "Okay, I can't summarize the article because you haven't provided any text. Please provide the article text so I can create a summary focusing on government decisions, major laws or schemes, and big economic/social events in India.",
+          "annotations": null,
+          "_meta": null
+        }
+      ]
+    },
+    {
+      "url": "https://economictimes.indiatimes.com/headlines.cms",
+      "summary": [
+        {
+          "type": "text",
+          "text": "Based on the provided text, which consists mostly of headlines and series titles from the Economic Times Prime, here's a summary focusing on potential government decisions, major laws/schemes, and big economic/social events in India in 2025:\n\n*   **GST Exemption on Air Purifiers:** The Delhi High Court is calling for a Goods and Services Tax (GST) exemption on air purifiers. This suggests potential government action regarding environmental concerns and public health.\n*   **No Hidden Charges on Forex Transactions:** The government may be implementing regulations to increase transparency in foreign exchange transactions. This would impact consumers and businesses involved in international finance.\n*   **CAT 2025 Results:** The results for the Common Admission Test (CAT) 2025 are scheduled to be released, a significant event related to higher education and career prospects.\n*   **Swiggy Instamart Trends:** Swiggy Instamart data reveals consumer purchasing habits. While not a government decision, it provides insight into social and economic trends related to online grocery shopping.\n*   **DK Shivakumar as Deputy CM:** DK Shivakumar remains as deputy CM which shows the continuity of the government.",
+          "annotations": null,
+          "_meta": null
+        }
+      ]
+    }
+  ]
+}
